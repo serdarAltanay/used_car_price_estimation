@@ -1,0 +1,7 @@
+# the data can be downloaded again with download_data.py
+data/
+__pycache__/
+*.pyc
+# the Word form is not part of the code
+*.docx
+~$*
